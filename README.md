@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img src="./assets/header-light.svg" width="100%" alt="Nishit Shivdasani, full-stack engineer in Ahmedabad, India. Lead developer of TestOwl, an AI test-automation suite. 2,500+ cloud test runs a day, 50K+ users at ~99% uptime on Sportafi, 3.5+ years of experience." />
+  <img src="./assets/header-light.svg" width="100%" alt="Nishit Shivdasani, full-stack engineer and lead developer of TestOwl, an AI test-automation suite. 2,500+ cloud test runs a day, 50K+ users at ~99% uptime on Sportafi, 3.5+ years of experience." />
 </picture>
 
 <p align="center">
