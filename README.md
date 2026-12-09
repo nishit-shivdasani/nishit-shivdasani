@@ -26,6 +26,30 @@ a team of three developers.
   </picture></a>
 </p>
 
+### How I build
+
+<a href="https://testowl.ai"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
+  <img src="./assets/architecture-light.svg" width="100%" alt="How a TestOwl test run flows: the app sends a run to the NestJS API, which uses Gemini AI agents to plan and heal tests and queues jobs on GCP Pub/Sub. Test runners on Cloud Run and Compute Engine execute them, and results return to the API and PostgreSQL." />
+</picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-status-dark.svg" />
+  <img src="./assets/portfolio-status-light.svg" width="100%" alt="Portfolio health: results of the nightly Playwright checks of my portfolio site" />
+</picture>
+
+<sub>I test my own site the way I test products at work: a Playwright suite in [`portfolio-check`](.github/portfolio-check/check.mjs) runs every night and redraws this board.</sub>
+
+<!-- ACTIVITY:START -->
+<!-- ACTIVITY:END -->
+
+### Track record
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/career-dark.svg" />
+  <img src="./assets/career-light.svg" width="100%" alt="Career as a git log, newest first: Apr 2026, lead developer on TestOwl at KRS Solutions. May 2025, MCA with First Class with Distinction. Jun 2024, joined eSparkBiz, full-stack on Sportafi. Aug 2023, started MCA. May 2023, BCA with First Class with Distinction. Jan 2023, first client projects. Jul 2020, started BCA at Dharmsinh Desai University." />
+</picture>
+
 ### Right now
 
 - Building TestOwl's AI testing on **Gemini and MCP**, and its new **API Testing** product
@@ -37,6 +61,23 @@ a team of three developers.
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnestjs%2Cnodejs%2Creact%2Cnextjs%2Celectron%2Cpostgres%2Credis%2Crabbitmq%2Cmongodb%2Cgcp%2Caws%2Cdocker%2Cpython%2Cdjango&perline=15&theme=dark" />
   <img src="https://skillicons.dev/icons?i=ts%2Cnestjs%2Cnodejs%2Creact%2Cnextjs%2Celectron%2Cpostgres%2Credis%2Crabbitmq%2Cmongodb%2Cgcp%2Caws%2Cdocker%2Cpython%2Cdjango&perline=15&theme=light" width="100%" alt="TypeScript, NestJS, Node.js, React, Next.js, Electron, PostgreSQL, Redis, RabbitMQ, MongoDB, Google Cloud, AWS, Docker, Python, Django" />
 </picture>
+
+<details>
+<summary><b>For recruiters: the 20-second version</b></summary>
+
+<br />
+
+| | |
+| --- | --- |
+| **Looking for** | Senior full-stack or backend engineering roles |
+| **Experience** | 3.5+ years; lead developer on TestOwl with a team of four |
+| **Core stack** | TypeScript, NestJS, Node.js, React and Next.js, PostgreSQL, Redis, GCP, AWS |
+| **Location** | Ahmedabad, India. Open to relocating and to remote roles |
+| **Notice period** | 60 days, negotiable |
+| **Résumé** | [Download the PDF](./assets/Nishit_Shivdasani_Resume.pdf) |
+| **Contact** | [its.nishit.shivdasani@gmail.com](mailto:its.nishit.shivdasani@gmail.com) or [book a call](https://calendly.com/nishit-studios8/new-meeting) |
+
+</details>
 
 <details>
 <summary><b>Repositories and activity</b></summary>

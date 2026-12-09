@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-check",
+  "private": true,
+  "type": "module",
+  "description": "Nightly Playwright checks of the portfolio site, drawn onto the profile README.",
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}
