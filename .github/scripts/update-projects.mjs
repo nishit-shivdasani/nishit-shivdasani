@@ -27,6 +27,8 @@ const MARKERS = {
   projects: ['<!-- PROJECTS:START -->', '<!-- PROJECTS:END -->'],
   collabs: ['<!-- COLLABS:START -->', '<!-- COLLABS:END -->'],
   private: ['<!-- PRIVATE:START -->', '<!-- PRIVATE:END -->'],
+  // Optional: holds the monthly activity chart once there is data to show.
+  activity: ['<!-- ACTIVITY:START -->', '<!-- ACTIVITY:END -->'],
 };
 
 const token = process.env.GITHUB_TOKEN;
@@ -193,6 +195,71 @@ const privateSection = privateRepos.length
     ].join('\n')
   : `<p align="center"><sub>No private contributions to report · updated ${generated}</sub></p>`;
 
+// Monthly commit chart. One aliased query covers the last twelve calendar
+// months. Private commits come from private repos the token can see, or,
+// failing that, from GitHub's anonymous restricted-contribution count, so the
+// chart works with either a GH_PAT or the "private contributions" profile
+// setting. A failure here leaves the tables alone.
+const { renderActivity } = await import('./lib/activity-chart.mjs');
+let activity = null;
+try {
+  const now = new Date();
+  const starts = Array.from(
+    { length: 12 },
+    (_, i) => new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - 11 + i, 1)),
+  );
+  const monthFields = starts
+    .map((start, i) => {
+      const end = new Date(Math.min(Date.UTC(start.getUTCFullYear(), start.getUTCMonth() + 1, 1) - 1000, now));
+      return `m${i}: contributionsCollection(from: "${start.toISOString()}", to: "${end.toISOString()}") {
+        restrictedContributionsCount
+        commitContributionsByRepository(maxRepositories: 100) {
+          contributions { totalCount }
+          repository { isPrivate isFork isArchived }
+        }
+      }`;
+    })
+    .join('\n');
+  const monthRes = await fetch('https://api.github.com/graphql', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'update-projects-script' },
+    body: JSON.stringify({ query: `query($login: String!) { user(login: $login) { ${monthFields} } }`, variables: { login } }),
+  });
+  const monthBody = await monthRes.json();
+  if (!monthRes.ok || monthBody.errors) throw new Error(JSON.stringify(monthBody.errors ?? monthRes.status));
+
+  const months = starts.map((start, i) => {
+    const m = monthBody.data.user[`m${i}`];
+    const repos = m.commitContributionsByRepository.filter((e) => !e.repository.isFork && !e.repository.isArchived);
+    const sum = (priv) =>
+      repos.filter((e) => e.repository.isPrivate === priv).reduce((n, e) => n + e.contributions.totalCount, 0);
+    return {
+      label: start.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' }),
+      private: Math.max(sum(true), m.restrictedContributionsCount),
+      public: sum(false),
+    };
+  });
+
+  if (months.some((m) => m.private > 0)) {
+    for (const theme of ['dark', 'light']) {
+      await (await import('node:fs/promises')).writeFile(
+        `assets/activity-${theme}.svg`,
+        renderActivity(months, privateLangs, theme),
+      );
+    }
+    activity = [
+      '<picture>',
+      '  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />',
+      '  <img src="./assets/activity-light.svg" width="100%" alt="My commits per month over the past year, private and public" />',
+      '</picture>',
+    ].join('\n');
+  } else {
+    console.log('Activity chart skipped: no private commits visible to this token yet.');
+  }
+} catch (err) {
+  console.error(`Activity chart skipped: ${err.message}`);
+}
+
 const fs = await import('node:fs/promises');
 let readme = await fs.readFile('README.md', 'utf8');
 
@@ -210,6 +277,11 @@ const replaceSection = (source, [start, end], content) => {
 readme = replaceSection(readme, MARKERS.projects, projectsSection);
 readme = replaceSection(readme, MARKERS.collabs, collabsSection);
 readme = replaceSection(readme, MARKERS.private, privateSection);
+// The activity block is optional: older READMEs without its markers keep working,
+// and it stays empty until there is something to draw.
+if (readme.includes(MARKERS.activity[0])) {
+  readme = replaceSection(readme, MARKERS.activity, activity ?? '');
+}
 
 await fs.writeFile('README.md', readme);
 

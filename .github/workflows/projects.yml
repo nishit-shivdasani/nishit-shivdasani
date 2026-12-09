@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 6 * * *" # runs every day at 06:00 UTC (11:30 IST)
   workflow_dispatch:
+  push:
+    # Re-run when the script or its chart change, on whichever branch that is.
+    paths:
+      - ".github/scripts/**"
+      - ".github/workflows/projects.yml"
 
 permissions:
   contents: write
@@ -50,16 +55,18 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
+          # The activity chart only exists once there is private work to draw.
+          git add assets/activity-dark.svg assets/activity-light.svg 2>/dev/null || true
 
           if git diff --staged --quiet; then
             echo "Tables unchanged since last run — nothing to push."
             exit 0
           fi
 
-          git commit -m "chore: refresh top projects table"
+          git commit -m "chore: refresh top projects table and activity chart"
 
           for attempt in 1 2 3; do
-            if git push; then
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
               exit 0
             fi
             echo "Push rejected (attempt $attempt) — rebasing onto latest ${GITHUB_REF_NAME}."
