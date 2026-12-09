@@ -1,10 +1,10 @@
 <img src="./assets/banner.svg" width="100%" alt="Nishit Shivdasani, full-stack engineer and lead developer of TestOwl, Ahmedabad, India. 2,500+ test runs a day, 50K+ users served, 3.5+ years shipping." />
 
 <p align="center">
-  <a href="https://nishit-shivdasani-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/nishit-shivdasani-54953540b/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
-  <a href="mailto:its.nishit.shivdasani@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email" /></a>
-  <a href="./assets/Nishit_Shivdasani_Resume.pdf"><img src="./assets/btn-resume.svg" height="40" alt="Résumé" /></a>
+  <a href="https://nishit-shivdasani-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" height="36" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nishit-shivdasani-54953540b/"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="mailto:its.nishit.shivdasani@gmail.com"><img src="./assets/btn-email.svg" height="36" alt="Email" /></a>
+  <a href="./assets/Nishit_Shivdasani_Resume.pdf"><img src="./assets/btn-resume.svg" height="36" alt="Résumé" /></a>
 </p>
 
 <br />
@@ -34,8 +34,8 @@ a team of three developers.
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nestjs,nodejs,react,nextjs,electron,postgres,redis,rabbitmq,mongodb,gcp,aws,docker,python,django&perline=15&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=ts,nestjs,nodejs,react,nextjs,electron,postgres,redis,rabbitmq,mongodb,gcp,aws,docker,python,django&perline=15&theme=light" width="100%" alt="TypeScript, NestJS, Node.js, React, Next.js, Electron, PostgreSQL, Redis, RabbitMQ, MongoDB, Google Cloud, AWS, Docker, Python, Django" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnestjs%2Cnodejs%2Creact%2Cnextjs%2Celectron%2Cpostgres%2Credis%2Crabbitmq%2Cmongodb%2Cgcp%2Caws%2Cdocker%2Cpython%2Cdjango&perline=15&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts%2Cnestjs%2Cnodejs%2Creact%2Cnextjs%2Celectron%2Cpostgres%2Credis%2Crabbitmq%2Cmongodb%2Cgcp%2Caws%2Cdocker%2Cpython%2Cdjango&perline=15&theme=light" width="100%" alt="TypeScript, NestJS, Node.js, React, Next.js, Electron, PostgreSQL, Redis, RabbitMQ, MongoDB, Google Cloud, AWS, Docker, Python, Django" />
 </picture>
 
 <details>
