@@ -1,0 +1,58 @@
+[
+  {
+    "at": "2026-12-09T09:26:57.566Z",
+    "passed": 8,
+    "total": 8,
+    "loadMs": 739,
+    "checks": [
+      {
+        "name": "Home page loads",
+        "ok": true,
+        "ms": 829,
+        "detail": ""
+      },
+      {
+        "name": "Loads in under 3 s",
+        "ok": true,
+        "ms": 0,
+        "detail": "739 ms"
+      },
+      {
+        "name": "In-page links reach their sections",
+        "ok": true,
+        "ms": 26,
+        "detail": "2 links"
+      },
+      {
+        "name": "No console errors",
+        "ok": true,
+        "ms": 0,
+        "detail": ""
+      },
+      {
+        "name": "Case studies open",
+        "ok": true,
+        "ms": 920,
+        "detail": "4 pages"
+      },
+      {
+        "name": "Résumé PDF downloads",
+        "ok": true,
+        "ms": 155,
+        "detail": ""
+      },
+      {
+        "name": "Contact links are valid",
+        "ok": true,
+        "ms": 7,
+        "detail": ""
+      },
+      {
+        "name": "Fits a phone screen",
+        "ok": true,
+        "ms": 345,
+        "detail": ""
+      }
+    ]
+  }
+]
