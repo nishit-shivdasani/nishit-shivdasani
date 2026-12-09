@@ -28,10 +28,12 @@ a team of three developers.
 
 ### How I build
 
-<a href="https://testowl.ai"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
-  <img src="./assets/architecture-light.svg" width="100%" alt="How a TestOwl test run flows: the app sends a run to the NestJS API, which uses Gemini AI agents to plan and heal tests and queues jobs on GCP Pub/Sub. Test runners on Cloud Run and Compute Engine execute them, and results return to the API and PostgreSQL." />
-</picture></a>
+<p>
+  <a href="https://testowl.ai"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
+    <img src="./assets/architecture-light.svg" width="100%" alt="How a TestOwl test run flows: the app sends a run to the NestJS API, which uses Gemini AI agents to plan and heal tests and queues jobs on GCP Pub/Sub. Test runners on Cloud Run and Compute Engine execute them, and results return to the API and PostgreSQL." />
+  </picture></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-status-dark.svg" />
