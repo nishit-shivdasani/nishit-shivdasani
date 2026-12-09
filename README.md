@@ -1,25 +1,42 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img src="./assets/header-light.svg" width="100%" alt="Nishit Shivdasani, full-stack engineer and lead developer of TestOwl, an AI test-automation suite. 2,500+ cloud test runs a day, 50K+ users at ~99% uptime on Sportafi, 3.5+ years of experience." />
-</picture>
+<img src="./assets/banner.svg" width="100%" alt="Nishit Shivdasani, full-stack engineer and lead developer of TestOwl, Ahmedabad, India. 2,500+ test runs a day, 50K+ users served, 3.5+ years shipping." />
 
 <p align="center">
-  <a href="https://nishit-shivdasani-portfolio.vercel.app"><b>Portfolio</b></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/nishit-shivdasani-54953540b/"><b>LinkedIn</b></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:its.nishit.shivdasani@gmail.com"><b>Email</b></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="./assets/Nishit_Shivdasani_Resume.pdf"><b>Résumé</b></a>
+  <a href="https://nishit-shivdasani-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nishit-shivdasani-54953540b/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
+  <a href="mailto:its.nishit.shivdasani@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email" /></a>
+  <a href="./assets/Nishit_Shivdasani_Resume.pdf"><img src="./assets/btn-resume.svg" height="40" alt="Résumé" /></a>
+</p>
+
+<br />
+
+I build products end to end, from NestJS services and PostgreSQL schemas to React and Electron
+clients and the cloud infrastructure that runs them. These days I lead development of TestOwl and
+a team of three developers.
+
+### Featured work
+
+<p>
+  <a href="https://testowl.ai"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-testowl-dark.svg" />
+    <img src="./assets/card-testowl-light.svg" width="49%" alt="TestOwl, an AI test-automation suite. Lead developer at KRS Solutions. Gemini AI agents, MCP, GCP cloud runner, Electron." />
+  </picture></a>
+  <a href="https://nishit-shivdasani-portfolio.vercel.app"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-sportafi-dark.svg" />
+    <img src="./assets/card-sportafi-light.svg" width="49%" alt="Sportafi, a sports fan platform. Full-stack engineer at eSparkBiz. ~99% uptime, 20 to 30% less database load, microservices." />
+  </picture></a>
 </p>
 
 ### Right now
 
-- Leading development of **TestOwl** at KRS Solutions, with a team of three
-- Building its AI testing on **Gemini and MCP**, plus the new **API Testing** product
+- Building TestOwl's AI testing on **Gemini and MCP**, and its new **API Testing** product
 - Planning **native mobile testing** for iOS and Android
 
 ### Stack
 
-<img src="https://skillicons.dev/icons?i=ts,nestjs,nodejs,react,nextjs,electron,postgres,redis,rabbitmq,mongodb,gcp,aws,docker,python,django&perline=15" width="100%" alt="TypeScript, NestJS, Node.js, React, Next.js, Electron, PostgreSQL, Redis, RabbitMQ, MongoDB, Google Cloud, AWS, Docker, Python, Django" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nestjs,nodejs,react,nextjs,electron,postgres,redis,rabbitmq,mongodb,gcp,aws,docker,python,django&perline=15&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,nestjs,nodejs,react,nextjs,electron,postgres,redis,rabbitmq,mongodb,gcp,aws,docker,python,django&perline=15&theme=light" width="100%" alt="TypeScript, NestJS, Node.js, React, Next.js, Electron, PostgreSQL, Redis, RabbitMQ, MongoDB, Google Cloud, AWS, Docker, Python, Django" />
+</picture>
 
 <details>
 <summary><b>Repositories and activity</b></summary>
