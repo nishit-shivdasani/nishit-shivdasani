@@ -6,50 +6,45 @@
 .ty{font-weight:600;fill:#F5B841}
 .d{font:400 14px 'B',system-ui,sans-serif;fill:#9AA4C7}
 .tg{font:600 12px 'B',system-ui,sans-serif;fill:#151B2E}
-.ln{stroke-dasharray:800;stroke-dashoffset:800;animation:draw 1.6s ease-out .2s forwards}
-.n{opacity:0;animation:pop .3s ease-out forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes pop{to{opacity:1}}
-@media (prefers-reduced-motion:reduce){.ln{animation:none;stroke-dashoffset:0}.n{animation:none;opacity:1}}
 </style>
 <rect x=".5" y=".5" width="899" height="407" rx="14" fill="#151B2E" stroke="#2A3352"/>
 <text class="h" x="32" y="48">git log --graph</text>
 <text class="s" x="868" y="48" text-anchor="end">My career, newest first</text>
-<path class="ln" d="M52 356 V92" stroke="#F5B841" stroke-width="3" fill="none" stroke-linecap="round"/>
-<path class="ln" d="M52 268 C52 246, 82 250, 82 224 V158.0 C82 148, 52 154, 52 136" stroke="#7C8CF0" stroke-width="3" fill="none" stroke-linecap="round" style="animation-delay:.6s"/>
-<g class="n" style="animation-delay:1.52s">
+<path d="M52 356 V92" stroke="#F5B841" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M52 268 C52 246, 82 250, 82 224 V158.0 C82 148, 52 154, 52 136" stroke="#7C8CF0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g>
 <circle cx="52" cy="92" r="6" fill="#151B2E" stroke="#F5B841" stroke-width="3"/>
 <rect x="122" y="80" width="104" height="22" rx="11" fill="#F5B841"/>
 <text class="tg" x="174.0" y="96" text-anchor="middle">HEAD → main</text>
 <text class="m" x="238" y="97"><tspan class="ty">feat:</tspan> lead developer on TestOwl at KRS Solutions</text>
 <text class="d" x="868" y="97" text-anchor="end">Apr 2026</text>
 </g>
-<g class="n" style="animation-delay:1.30s">
+<g>
 <circle cx="52" cy="136" r="7" fill="#151B2E" stroke="#F5B841" stroke-width="3"/>
 <text class="m" x="122" y="141"><tspan class="ty">merge:</tspan> branch 'mca': First Class with Distinction</text>
 <text class="d" x="868" y="141" text-anchor="end">May 2025</text>
 </g>
-<g class="n" style="animation-delay:1.08s">
+<g>
 <circle cx="52" cy="180" r="6" fill="#151B2E" stroke="#F5B841" stroke-width="3"/>
 <text class="m" x="122" y="185"><tspan class="ty">feat:</tspan> join eSparkBiz, full-stack on Sportafi</text>
 <text class="d" x="868" y="185" text-anchor="end">Jun 2024</text>
 </g>
-<g class="n" style="animation-delay:0.86s">
+<g>
 <circle cx="82" cy="224" r="6" fill="#151B2E" stroke="#7C8CF0" stroke-width="3"/>
 <text class="m" x="122" y="229"><tspan class="ty">feat:</tspan> start MCA, Dharmsinh Desai University</text>
 <text class="d" x="868" y="229" text-anchor="end">Aug 2023</text>
 </g>
-<g class="n" style="animation-delay:0.64s">
+<g>
 <circle cx="52" cy="268" r="7" fill="#151B2E" stroke="#F5B841" stroke-width="3"/>
 <text class="m" x="122" y="273"><tspan class="ty">release:</tspan> BCA, First Class with Distinction</text>
 <text class="d" x="868" y="273" text-anchor="end">May 2023</text>
 </g>
-<g class="n" style="animation-delay:0.42s">
+<g>
 <circle cx="52" cy="312" r="6" fill="#151B2E" stroke="#F5B841" stroke-width="3"/>
 <text class="m" x="122" y="317"><tspan class="ty">feat:</tspan> first client projects in Django, React and MEAN</text>
 <text class="d" x="868" y="317" text-anchor="end">Jan 2023</text>
 </g>
-<g class="n" style="animation-delay:0.20s">
+<g>
 <circle cx="52" cy="356" r="6" fill="#151B2E" stroke="#F5B841" stroke-width="3"/>
 <text class="m" x="122" y="361"><tspan class="ty">init:</tspan> BCA, Dharmsinh Desai University</text>
 <text class="d" x="868" y="361" text-anchor="end">Jul 2020</text>
